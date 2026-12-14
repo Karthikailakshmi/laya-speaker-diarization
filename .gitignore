@@ -1,0 +1,27 @@
+
+# Environment and secrets
+.env
+.env.*
+!.env.example
+
+# Virtual environments
+.venv/
+venv/
+speakerenv/
+
+# Python cache
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# Local database and user data
+data/*.db
+data/*.db-*
+data/uploads/*
+data/reports/*
+!data/uploads/.gitkeep
+!data/reports/.gitkeep
+
+# Logs and downloaded models
+*.log
+models/

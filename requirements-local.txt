@@ -1,0 +1,4 @@
+# Local transcription and speaker diarization. Install after requirements.txt.
+faster-whisper>=1.1
+pyannote.audio>=4.0
+torch
